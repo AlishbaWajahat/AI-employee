@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment & Secrets
+.env
+credentials.json
+token.json
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# UV
+uv.lock
+
+# Logs (keep structure, not contents)
+Vault/Logs/*.log
+Vault/Logs/*.json
+
+# Session data
+whatsapp_session/
+.playwright-data/
+
+# PM2 logs
+logs/pm2/

@@ -1,0 +1,1 @@
+Just built an autonomous AI employee that watches my file system, processes tasks, and posts to LinkedIn — all while I sleep. The future of personal productivity isn't apps, it's agents. Here's what I learned building it in a weekend.
